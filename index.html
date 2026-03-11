@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEUST Library Barcode Generator</title>
+
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+<h1>📚 NEUST Library Barcode</h1>
+<p>Sto. Domingo Campus Library</p>
+</div>
+
+<p>Enter Accession Number</p>
+<input type="text" id="barcodeText" placeholder="Enter accession number(SDC - 00000)" aria-label="Accession number">
+
+<div class="button-group">
+	<button id="generateBtn" class="primary">Generate</button>
+	<button id="downloadPng">Download PNG</button>
+	<button id="downloadJpg">Download JPG</button>
+</div>
+
+<div class="preview">
+<canvas id="barcode"></canvas>
+</div>
+
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

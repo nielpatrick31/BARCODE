@@ -1,0 +1,124 @@
+/* Improved styles for NEUST Library Barcode */
+
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg,#0f4c75 0%, #3282b8 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container{
+  background: #fff;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(15,76,117,0.18);
+  width: 100%;
+  max-width: 520px;
+  text-align: center;
+}
+
+.header{
+  margin-bottom: 18px;
+}
+
+.header h1{
+  font-size: 20px;
+  color: #0f4c75;
+  margin-bottom: 6px;
+}
+
+.header p{
+  font-size: 13px;
+  color: #52606d;
+}
+
+input[type="text"]{
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #d6dbe0;
+  margin-top: 14px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color .15s, box-shadow .15s;
+}
+
+input[type="text"]:focus{
+  border-color: #0f4c75;
+  box-shadow: 0 4px 18px rgba(15,76,117,0.08);
+}
+
+.button-group{
+  margin-top: 14px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+button{
+  flex: 1 1 140px;
+  min-width: 120px;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 10px;
+  background: #2f6f98;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform .08s ease, background .12s ease;
+}
+
+button.primary{
+  background: linear-gradient(90deg,#0f4c75,#2f6f98);
+  box-shadow: 0 8px 18px rgba(15,76,117,0.12);
+}
+
+button:hover{ transform: translateY(-2px); }
+
+button:active{ transform: translateY(0); }
+
+button:disabled{
+  background: #cfd8e1;
+  cursor: not-allowed;
+}
+
+.preview{
+  margin-top: 20px;
+  background: #fafafa;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #eef0f3;
+}
+
+.preview{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+canvas{
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  display: block;
+  image-rendering: -webkit-optimize-contrast;
+}
+
+@media (max-width:420px){
+  .container{ padding: 18px; }
+  .header h1{ font-size: 18px; }
+}
+
+/* small helper */
+.visually-hidden{ position:absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden; }
